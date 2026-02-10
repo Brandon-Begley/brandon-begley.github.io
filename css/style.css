@@ -1,0 +1,212 @@
+/* ===== RESET ===== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* ===== ROOT VARIABLES ===== */
+:root{
+  --bg: #0f1720;
+  --panel: #141820;
+  --text: #e6eef8;
+  --accent: #4da3ff;
+  --muted: #9bb6d6;
+  --border: rgba(77,163,255,0.12);
+}
+
+/* ===== GLOBAL ===== */
+body {
+  font-family: 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  line-height: 1.6;
+}
+
+a {
+  color: var(--accent);
+  text-decoration: none;
+}
+
+a:hover {
+  text-shadow: none;
+  border-bottom-color: var(--border);
+  color: var(--accent);
+}
+
+.container {
+  width: 90%;
+  max-width: 900px;
+  margin: auto;
+}
+
+/* ===== HERO ===== */
+.hero {
+  min-height: 60vh;
+  display: flex;
+  align-items: center;
+  background: linear-gradient(180deg, rgba(20,24,32,0.6), transparent 60%);
+  border-bottom: 1px solid var(--border);
+}
+
+.hero h1 {
+  font-size: 3rem;
+  color: var(--text);
+  font-weight: 700;
+  text-shadow: none;
+}
+
+.subtitle {
+  margin-top: 0.5rem;
+  color: var(--muted);
+}
+
+/* ===== SOCIAL LINKS ===== */
+.social-links {
+  margin-top: 1rem;
+}
+
+.social-links a {
+  margin-right: 15px;
+  font-size: 0.95rem;
+}
+
+/* ===== SECTIONS ===== */
+.section {
+  padding: 4rem 0;
+}
+
+.section h2 {
+  font-size: 1.8rem;
+  margin-bottom: 1rem;
+  color: var(--accent);
+  border-bottom: 1px dashed var(--accent);
+  padding-bottom: 0.3rem;
+}
+
+/* ===== PROJECTS ===== */
+.projects-grid {
+  display: grid;
+  gap: 1.5rem;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+}
+
+.project-card {
+  background: linear-gradient(180deg, rgba(255,255,255,0.01), rgba(255,255,255,0.00));
+  border: 1px solid var(--border);
+  padding: 1.2rem;
+  border-radius: 8px;
+  box-shadow: 0 6px 18px rgba(0,0,0,0.35);
+}
+
+.project-card h3 {
+  color: var(--accent);
+  margin-bottom: 0.5rem;
+}
+
+.project-card p {
+  font-size: 0.9rem;
+  color: var(--text);
+}
+
+.project-card a {
+  display: inline-block;
+  margin-top: 0.7rem;
+  font-size: 0.85rem;
+}
+
+/* ===== FOOTER ===== */
+footer {
+  border-top: 1px solid var(--border);
+  padding: 2rem 0;
+  text-align: center;
+  font-size: 0.9rem;
+  color: var(--muted);
+}
+
+/* ===== CURSOR EFFECT ===== */
+::selection {
+  background: rgba(77,163,255,0.18);
+  color: var(--text);
+}
+
+.typed-text {
+  font-size: 2.4rem;
+  font-weight: 700;
+  border-right: 2px solid rgba(77,163,255,0.6);
+  white-space: nowrap;
+  overflow: hidden;
+  display: inline-block;
+}
+
+/* ===== INTERACTIONS ===== */
+.social-links a {
+  padding: 6px 8px;
+  border-radius: 6px;
+  transition: background-color .18s ease, transform .12s ease;
+}
+.social-links a:focus {
+  outline: 2px solid rgba(77,163,255,0.18);
+  outline-offset: 2px;
+}
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 800px) {
+  .hero h1 {
+    font-size: 2.4rem;
+  }
+
+  .typed-text {
+    font-size: 1.6rem;
+  }
+
+  .subtitle {
+    font-size: 0.95rem;
+  }
+
+  .social-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+  }
+
+  .social-links a {
+    margin-right: 0;
+  }
+
+  .projects-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .project-card {
+    padding: 1rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .hero {
+    padding: 3rem 0;
+  }
+
+  .hero h1 {
+    font-size: 1.8rem;
+  }
+
+  .typed-text {
+    font-size: 1.2rem;
+    border-right: none;
+  }
+
+  .subtitle {
+    font-size: 0.9rem;
+  }
+
+  .social-links a {
+    display: block;
+    width: fit-content;
+  }
+
+  .container {
+    width: 94%;
+  }
+}
