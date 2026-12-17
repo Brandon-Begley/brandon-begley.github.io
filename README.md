@@ -8,9 +8,9 @@ Systems administrator and IT support specialist in Greenfield, Indiana, with 9 y
 
 **Projects**
 - [Homelab-Documentation](https://github.com/Brandon-Begley/Homelab-Documentation): architecture, design decisions, runbooks and incident reviews for the homelab
-- Fitness Hub: a self-hosted training and nutrition app (FastAPI, React, PostgreSQL, MQTT, Home Assistant). The code is private; a walkthrough is available on request
+- Fitness Hub: a self-hosted training and nutrition app (FastAPI, React, PostgreSQL, MQTT, Home Assistant).
 - [IronMind](https://github.com/Brandon-Begley/IronMind): Black Barbell Strength, a Flutter powerlifting training app
-- [Workstation-Onboarding-Script](https://github.com/Brandon-Begley/Workstation-Onboarding-Script): one-run Windows workstation setup with PowerShell and winget
+
 
 **Skills:** JumpCloud, MDM, Windows Server and Active Directory, macOS, Linux, UniFi, VLANs, firewall zones, DNS, Tailscale/WireGuard, Proxmox VE, Docker, TrueNAS, Prometheus, Grafana, Home Assistant, PowerShell, Python
 
