@@ -9,201 +9,269 @@
   <meta property="og:description" content="Systems administrator with 9 years of hands-on technical experience, plus a three-node Proxmox homelab documented like production.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
-  <header class="top">
-    <div class="wrap">
-      <h1>Brandon Begley</h1>
-      <p class="role">Systems Administrator · IT Support Specialist</p>
-      <p class="contact">
-        <span>Greenfield, Indiana</span>
-        <a href="mailto:begley.brandon@yahoo.com">begley.brandon@yahoo.com</a>
-        <a href="https://www.linkedin.com/in/brandon-begley-7b1731327/">LinkedIn</a>
-        <a href="https://github.com/Brandon-Begley">GitHub</a>
-      </p>
-      <nav class="sections" aria-label="Sections">
-        <a href="#experience">Experience</a>
-        <a href="#homelab">Homelab</a>
-        <a href="#projects">Projects</a>
-        <a href="#skills">Skills</a>
+  <header class="bar">
+    <div class="wrap bar-inner">
+      <a class="host" href="#top">brandon-begley<span>.github.io</span></a>
+      <nav aria-label="Sections">
+        <a href="#experience">experience</a>
+        <a href="#homelab">homelab</a>
+        <a href="#projects">projects</a>
+        <a href="#skills">skills</a>
+        <a href="#contact">contact</a>
       </nav>
     </div>
   </header>
 
-  <main class="wrap">
-    <section id="summary">
-      <p class="lead">
-        Systems administrator and IT support specialist with 9 years of hands-on technical
-        experience, from board-level hardware repair to enterprise identity and endpoint
-        management. At Sonicu I led the company's move to JumpCloud and support 100+ users and
-        devices across Windows and macOS. At home I run a three-node Proxmox cluster with a
-        segmented UniFi network, Tailscale remote access, full monitoring and layered backups,
-        and I document it the way I would at work.
-      </p>
-      <p class="certs"><strong>Certifications:</strong> CompTIA A+ · Google IT Support Professional Certificate · Microsoft IT Support Specialist Certificate</p>
+  <main id="top">
+    <section class="hero">
+      <div class="wrap hero-grid">
+        <div>
+          <p class="eyebrow">Systems Administration · Identity · Networking · Virtualization</p>
+          <h1>Brandon Begley</h1>
+          <p class="role">Systems Administrator &amp; IT Support Specialist</p>
+          <p class="summary">
+            Nine years of hands-on technical work, from board-level hardware repair to
+            enterprise identity and endpoint management. At Sonicu I led the move to JumpCloud
+            and run IT for 100+ users and devices across Windows and macOS. At home I run a
+            three-node Proxmox cluster on a segmented UniFi network, and I operate and document
+            it like production.
+          </p>
+          <div class="actions">
+            <a class="btn primary" href="mailto:begley.brandon@yahoo.com">Email me</a>
+            <a class="btn" href="https://www.linkedin.com/in/brandon-begley-7b1731327/">LinkedIn</a>
+            <a class="btn" href="https://github.com/Brandon-Begley">GitHub</a>
+            <a class="btn" href="https://github.com/Brandon-Begley/Homelab-Documentation">Homelab docs</a>
+          </div>
+        </div>
+
+        <aside class="panel sysinfo" aria-label="Profile summary">
+          <div class="panel-title"><span class="dots"><i></i><i></i><i></i></span>profile</div>
+          <dl>
+            <dt>role</dt><dd>Systems Administrator</dd>
+            <dt>employer</dt><dd>Sonicu, LLC</dd>
+            <dt>location</dt><dd>Greenfield, Indiana</dd>
+            <dt>focus</dt><dd>Identity, endpoints, networks, virtualization</dd>
+            <dt>certs</dt><dd>CompTIA A+, Google IT Support, Microsoft IT Support</dd>
+            <dt>status</dt><dd><span class="ok"></span>Open to systems administration roles</dd>
+          </dl>
+        </aside>
+      </div>
+
+      <div class="wrap">
+        <ul class="metrics">
+          <li><b>9 yrs</b><span>hands-on technical experience</span></li>
+          <li><b>100+</b><span>users and devices supported</span></li>
+          <li><b>3 nodes</b><span>Proxmox VE cluster</span></li>
+          <li><b>26</b><span>VMs and containers</span></li>
+          <li><b>4 VLANs</b><span>with zone-based firewall</span></li>
+          <li><b>45+</b><span>uptime monitors</span></li>
+        </ul>
+      </div>
     </section>
 
-    <section id="experience">
-      <h2>Experience</h2>
+    <section id="experience" class="section">
+      <div class="wrap">
+        <h2><span>01</span>Experience</h2>
 
-      <article class="job">
-        <div class="job-head">
-          <h3>Tech Support &amp; IT Support Specialist <span>Sonicu, LLC</span></h3>
-          <p class="dates">Jan 2025 – Present</p>
-        </div>
-        <ul>
-          <li>Led the company's rollout of JumpCloud, moving from locally managed workstations to centralized, cloud-based identity and device management.</li>
-          <li>Designed and deployed automated device enrollment, user provisioning, authentication policies and remote administration for Windows and macOS.</li>
-          <li>Put centralized password policies, MFA and role-based access controls in place, simplifying onboarding and offboarding.</li>
-          <li>Primary systems administrator for 100+ users and devices, also covering help desk, networking and hardware.</li>
-          <li>Own workstation provisioning end to end. Replacing manual local administration with cloud-managed policies cut admin overhead.</li>
-          <li>Administer the UniFi network, including an isolated network built for Tier II device testing and diagnostics.</li>
-          <li>Support customers on automated environmental monitoring products through Zoom and the HubSpot ticket pipeline.</li>
-          <li>Wrote 10+ procedural guides and training documents that shortened new-hire onboarding and sped up ticket resolution.</li>
-        </ul>
-      </article>
-
-      <article class="job">
-        <div class="job-head">
-          <h3>Store Manager <span>Techy by Dr. Phone Fix</span></h3>
-          <p class="dates">Sep 2023 – May 2024</p>
-        </div>
-        <ul>
-          <li>Exceeded sales targets by 15% through process improvements and customer satisfaction work.</li>
-          <li>Supervised and mentored 8+ technicians with technical training and performance coaching.</li>
-          <li>Performed complex repairs on phones, tablets and computers with a 95%+ success rate.</li>
-          <li>Ran daily operations for a high-volume repair center: scheduling, inventory, hiring, vendors and procurement.</li>
-        </ul>
-      </article>
-
-      <article class="job">
-        <div class="job-head">
-          <h3>Repair Technician <span>CPR &amp; Computer Express</span></h3>
-          <p class="dates">Nov 2020 – Feb 2022</p>
-        </div>
-        <ul>
-          <li>Repaired desktops, laptops and mobile devices with a 98% customer satisfaction rating.</li>
-          <li>Advanced hardware diagnostics, motherboard-level troubleshooting and precision soldering.</li>
-          <li>Malware removal, data recovery and system configuration, tracked in RepairDesk.</li>
-        </ul>
-      </article>
-
-      <article class="job">
-        <div class="job-head">
-          <h3>Technician / Manager <span>uBreakiFix</span></h3>
-          <p class="dates">Aug 2017 – Nov 2020</p>
-        </div>
-        <ul>
-          <li>Specialized in board-level repair and micro soldering for mobile devices and computers.</li>
-          <li>Diagnosed and repaired phones, tablets, consoles and laptops, including data recovery.</li>
-          <li>Built training programs for new technicians and supervised store operations.</li>
-        </ul>
-      </article>
+        <ol class="timeline">
+          <li>
+            <div class="when">Jan 2025 – Present</div>
+            <div class="job">
+              <h3>Tech Support &amp; IT Support Specialist</h3>
+              <p class="org">Sonicu, LLC</p>
+              <ul>
+                <li>Led the company's rollout of <strong>JumpCloud</strong>, moving from locally managed workstations to centralized, cloud-based identity and device management.</li>
+                <li>Designed and deployed automated device enrollment, user provisioning, authentication policies and remote administration for Windows and macOS.</li>
+                <li>Put centralized password policies, <strong>MFA</strong> and role-based access controls in place, simplifying onboarding and offboarding.</li>
+                <li>Primary systems administrator for <strong>100+ users and devices</strong>, also covering help desk, networking and hardware.</li>
+                <li>Own workstation provisioning end to end. Replacing manual local administration with cloud-managed policies cut admin overhead.</li>
+                <li>Administer the UniFi network, including an isolated network built for Tier II device testing and diagnostics.</li>
+                <li>Support customers on automated environmental monitoring products through Zoom and the HubSpot ticket pipeline.</li>
+                <li>Wrote <strong>10+ procedural guides</strong> and training documents that shortened new-hire onboarding and sped up ticket resolution.</li>
+              </ul>
+              <p class="tags"><span>JumpCloud</span><span>MDM</span><span>MFA</span><span>RBAC</span><span>Windows</span><span>macOS</span><span>UniFi</span><span>HubSpot</span></p>
+            </div>
+          </li>
+          <li>
+            <div class="when">Sep 2023 – May 2024</div>
+            <div class="job">
+              <h3>Store Manager</h3>
+              <p class="org">Techy by Dr. Phone Fix</p>
+              <ul>
+                <li>Exceeded sales targets by <strong>15%</strong> through process improvements and customer satisfaction work.</li>
+                <li>Supervised and mentored <strong>8+ technicians</strong> with technical training and performance coaching.</li>
+                <li>Performed complex repairs on phones, tablets and computers with a 95%+ success rate.</li>
+                <li>Ran daily operations for a high-volume repair center: scheduling, inventory, hiring, vendors and procurement.</li>
+              </ul>
+            </div>
+          </li>
+          <li>
+            <div class="when">Nov 2020 – Feb 2022</div>
+            <div class="job">
+              <h3>Repair Technician</h3>
+              <p class="org">CPR &amp; Computer Express</p>
+              <ul>
+                <li>Repaired desktops, laptops and mobile devices with a <strong>98%</strong> customer satisfaction rating.</li>
+                <li>Advanced hardware diagnostics, motherboard-level troubleshooting and precision soldering.</li>
+                <li>Malware removal, data recovery and system configuration, tracked in RepairDesk.</li>
+              </ul>
+            </div>
+          </li>
+          <li>
+            <div class="when">Aug 2017 – Nov 2020</div>
+            <div class="job">
+              <h3>Technician / Manager</h3>
+              <p class="org">uBreakiFix</p>
+              <ul>
+                <li>Specialized in board-level repair and micro soldering for mobile devices and computers.</li>
+                <li>Diagnosed and repaired phones, tablets, consoles and laptops, including data recovery.</li>
+                <li>Built training programs for new technicians and supervised store operations.</li>
+              </ul>
+            </div>
+          </li>
+        </ol>
+      </div>
     </section>
 
-    <section id="homelab">
-      <h2>Homelab</h2>
-      <p>
-        A three-node Proxmox VE cluster and a Raspberry Pi behind a segmented UniFi network. It
-        runs the services my family uses every day, and I use it to practice running
-        infrastructure properly: runbooks, incident reviews, a changelog and read-only
-        automation.
-        <a href="https://github.com/Brandon-Begley/Homelab-Documentation">Full documentation on GitHub</a>.
-      </p>
-      <figure>
-        <a href="assets/homelab-network.svg"><img src="assets/homelab-network.svg" alt="Homelab network diagram: UniFi Dream Machine Pro, four VLANs, three Proxmox nodes and a Raspberry Pi" width="1120" height="650"></a>
-        <figcaption>Click the diagram to open it full size.</figcaption>
-      </figure>
-      <div class="grid">
-        <div>
-          <h3>Virtualization</h3>
-          <p>Proxmox VE cluster with 26 VMs and LXC containers: Home Assistant, Plex, Immich, Mealie, Vaultwarden, TrueNAS and a Windows Server domain controller. Workloads rebalanced across nodes after a memory-pressure outage.</p>
-        </div>
-        <div>
-          <h3>Network and security</h3>
-          <p>UDM Pro, managed switch and Wi-Fi 7 AP. VLANs for servers, management, IoT and users, with zone-based firewall rules, IPS in block mode and SNMPv3.</p>
-        </div>
-        <div>
-          <h3>DNS and remote access</h3>
-          <p>AdGuard Home for every VLAN (DNS-over-HTTPS, DNSSEC). Remote access through a Tailscale subnet router, with HTTPS apps published by Tailscale Serve and Caddy. No admin interface is exposed to the internet.</p>
-        </div>
-        <div>
-          <h3>Monitoring and automation</h3>
-          <p>Prometheus, Grafana, UnPoller, the SNMP exporter and Uptime Kuma (45+ monitors). n8n reports on inventory, backups, storage and pending updates, all with read-only credentials.</p>
-        </div>
-        <div>
-          <h3>Backups</h3>
-          <p>Layered backups for critical services: in-app backups, nightly Proxmox jobs and automatic off-node copies, with a daily audit that flags anything missed.</p>
-        </div>
-        <div>
-          <h3>Home Assistant</h3>
-          <p>Family and fitness dashboards, presence alerts, a local AI voice assistant, and two Echo Shows converted into Home Assistant displays.</p>
+    <section id="homelab" class="section alt">
+      <div class="wrap">
+        <h2><span>02</span>Homelab</h2>
+        <p class="intro">
+          A three-node Proxmox VE cluster and a Raspberry Pi behind a segmented UniFi network. It
+          runs the services my family uses every day, and it's where I practice running
+          infrastructure properly: runbooks, incident reviews, a changelog and read-only automation.
+        </p>
+
+        <figure class="panel">
+          <div class="panel-title"><span class="dots"><i></i><i></i><i></i></span>homelab-network.svg</div>
+          <a href="assets/homelab-network.svg"><img src="assets/homelab-network.svg" alt="Homelab network diagram: UniFi Dream Machine Pro, four VLANs, three Proxmox nodes and a Raspberry Pi" width="1120" height="650"></a>
+        </figure>
+
+        <div class="cards three">
+          <article class="card">
+            <p class="label">virtualization</p>
+            <h3>Proxmox VE cluster</h3>
+            <p>26 VMs and LXC containers across three nodes: Home Assistant, Plex, Immich, Vaultwarden, TrueNAS and a Windows Server domain controller.</p>
+          </article>
+          <article class="card">
+            <p class="label">network</p>
+            <h3>Segmented UniFi network</h3>
+            <p>UDM Pro, managed switch and Wi-Fi 7 AP. VLANs with zone-based firewall rules, an IoT zone with an explicit allow list, IPS in block mode, SNMPv3.</p>
+          </article>
+          <article class="card">
+            <p class="label">access</p>
+            <h3>DNS and remote access</h3>
+            <p>AdGuard Home with DNS-over-HTTPS and DNSSEC for every VLAN. Tailscale subnet router and Serve; no admin interface is exposed to the internet.</p>
+          </article>
+          <article class="card">
+            <p class="label">observability</p>
+            <h3>Monitoring and reporting</h3>
+            <p>Prometheus, Grafana, UnPoller, SNMP exporter and Uptime Kuma. n8n reports on inventory, backups, storage and updates with read-only credentials.</p>
+          </article>
+          <article class="card">
+            <p class="label">resilience</p>
+            <h3>Layered backups</h3>
+            <p>In-app backups, nightly Proxmox jobs and off-node copies for critical services, checked by a daily backup audit.</p>
+          </article>
+          <article class="card">
+            <p class="label">operations</p>
+            <h3>Run like production</h3>
+            <p>Patching runbook, design decisions, incident reviews and a changelog, all in the <a href="https://github.com/Brandon-Begley/Homelab-Documentation">public documentation</a>.</p>
+          </article>
         </div>
       </div>
     </section>
 
-    <section id="projects">
-      <h2>Projects</h2>
-
-      <article class="project">
-        <h3>Fitness Hub</h3>
-        <p class="meta">FastAPI · React PWA · PostgreSQL · Docker Compose · MQTT · Grafana</p>
-        <p>A self-hosted training and nutrition app built around powerlifting. It syncs workouts from Hevy and food from Cronometer, plans meets and attempts, scores nutrition daily, and publishes about 43 entities to Home Assistant for briefings and reminders. 110+ automated tests. The code is in a private repository; a walkthrough is available on request.</p>
-        <p class="links"><a href="https://github.com/Brandon-Begley/Homelab-Documentation/blob/main/home-assistant/fitness.md">How it fits into the homelab</a></p>
-      </article>
-
-      <article class="project">
-        <h3>Homelab Documentation</h3>
-        <p class="meta">Proxmox · UniFi · Tailscale · Prometheus · n8n · Home Assistant</p>
-        <p>Public documentation for the homelab, written like an operations wiki: architecture and design decisions, a patching runbook, backup coverage, incident reviews and a changelog.</p>
-        <p class="links"><a href="https://github.com/Brandon-Begley/Homelab-Documentation">View on GitHub</a></p>
-      </article>
-
-      <article class="project">
-        <h3>Black Barbell Strength (IronMind)</h3>
-        <p class="meta">Flutter · Dart · Supabase</p>
-        <p>A strength and powerlifting training app: goals, planned and generated workouts, set logging, estimated 1RM tracking and RPE-based fatigue management. Developed in a remote VS Code environment in the homelab.</p>
-        <p class="links"><a href="https://github.com/Brandon-Begley/IronMind">View on GitHub</a></p>
-      </article>
-
-      <article class="project">
-        <h3>Workstation Onboarding Script</h3>
-        <p class="meta">PowerShell · winget</p>
-        <p>A PowerShell script that sets up a new Windows workstation in one run: installs the standard apps with winget, pins them to the taskbar, sets power options and cleans up the taskbar.</p>
-        <p class="links"><a href="https://github.com/Brandon-Begley/Workstation-Onboarding-Script">View on GitHub</a></p>
-      </article>
+    <section id="projects" class="section">
+      <div class="wrap">
+        <h2><span>03</span>Projects</h2>
+        <div class="cards two">
+          <article class="card project">
+            <p class="label">full-stack app</p>
+            <h3>Fitness Hub</h3>
+            <p>A self-hosted training and nutrition app built around powerlifting. Syncs workouts from Hevy and food from Cronometer, plans meets, and publishes about 43 entities to Home Assistant for briefings and reminders. 110+ automated tests. Private repository; walkthrough on request.</p>
+            <p class="tags"><span>FastAPI</span><span>React</span><span>PostgreSQL</span><span>Docker</span><span>MQTT</span><span>Grafana</span></p>
+            <a class="more" href="https://github.com/Brandon-Begley/Homelab-Documentation/blob/main/home-assistant/fitness.md">How it fits the homelab →</a>
+          </article>
+          <article class="card project">
+            <p class="label">documentation</p>
+            <h3>Homelab Documentation</h3>
+            <p>Public operations wiki for the homelab: architecture and design decisions, patching runbook, backup coverage, incident reviews and a changelog.</p>
+            <p class="tags"><span>Proxmox</span><span>UniFi</span><span>Tailscale</span><span>Prometheus</span><span>n8n</span></p>
+            <a class="more" href="https://github.com/Brandon-Begley/Homelab-Documentation">View on GitHub →</a>
+          </article>
+          <article class="card project">
+            <p class="label">mobile / web app</p>
+            <h3>Black Barbell Strength</h3>
+            <p>A strength and powerlifting training app: goals, planned and generated workouts, set logging, estimated 1RM tracking and RPE-based fatigue management. Developed in a remote VS Code environment in the homelab.</p>
+            <p class="tags"><span>Flutter</span><span>Dart</span><span>Supabase</span></p>
+            <a class="more" href="https://github.com/Brandon-Begley/IronMind">View on GitHub →</a>
+          </article>
+          <article class="card project">
+            <p class="label">automation</p>
+            <h3>Workstation Onboarding Script</h3>
+            <p>Sets up a new Windows workstation in one run: installs the standard apps with winget, pins them to the taskbar, sets power options and cleans up the taskbar.</p>
+            <p class="tags"><span>PowerShell</span><span>winget</span></p>
+            <a class="more" href="https://github.com/Brandon-Begley/Workstation-Onboarding-Script">View on GitHub →</a>
+          </article>
+        </div>
+      </div>
     </section>
 
-    <section id="skills">
-      <h2>Skills</h2>
-      <dl class="skills">
-        <dt>Identity and endpoints</dt>
-        <dd>JumpCloud, MDM, automated device enrollment, user provisioning and deprovisioning, MFA, password policies, role-based access control</dd>
-        <dt>Operating systems</dt>
-        <dd>Windows 10/11, Windows Server and Active Directory, macOS, Linux (Debian)</dd>
-        <dt>Networking and security</dt>
-        <dd>UniFi, VLANs and segmentation, firewall zones, TCP/IP, DNS, DHCP, VPN (Tailscale, WireGuard), IPS/IDS, SNMPv3</dd>
-        <dt>Virtualization</dt>
-        <dd>Proxmox VE clustering, VMs and LXC containers, Docker and Docker Compose, VMware, AWS, TrueNAS, backup and recovery</dd>
-        <dt>Monitoring and automation</dt>
-        <dd>Prometheus, Grafana, Uptime Kuma, n8n, Home Assistant, MQTT, PowerShell, Python, REST APIs, Git</dd>
-        <dt>Software</dt>
-        <dd>Google Workspace, Microsoft 365, HubSpot, Microsoft Teams, Zoom, SharePoint</dd>
-        <dt>Hardware</dt>
-        <dd>Workstation and server hardware, network equipment, mobile device repair, micro soldering</dd>
-      </dl>
+    <section id="skills" class="section alt">
+      <div class="wrap">
+        <h2><span>04</span>Skills</h2>
+        <div class="skills">
+          <div><h3>Identity &amp; endpoints</h3><p class="tags"><span>JumpCloud</span><span>MDM</span><span>Device enrollment</span><span>Provisioning</span><span>MFA</span><span>Password policy</span><span>RBAC</span></p></div>
+          <div><h3>Operating systems</h3><p class="tags"><span>Windows 10/11</span><span>Windows Server</span><span>Active Directory</span><span>macOS</span><span>Debian Linux</span></p></div>
+          <div><h3>Networking &amp; security</h3><p class="tags"><span>UniFi</span><span>VLANs</span><span>Firewall zones</span><span>TCP/IP</span><span>DNS</span><span>DHCP</span><span>Tailscale</span><span>WireGuard</span><span>IPS/IDS</span><span>SNMPv3</span></p></div>
+          <div><h3>Virtualization</h3><p class="tags"><span>Proxmox VE</span><span>LXC</span><span>Docker</span><span>Docker Compose</span><span>VMware</span><span>AWS</span><span>TrueNAS</span><span>Backup &amp; recovery</span></p></div>
+          <div><h3>Monitoring &amp; automation</h3><p class="tags"><span>Prometheus</span><span>Grafana</span><span>Uptime Kuma</span><span>n8n</span><span>Home Assistant</span><span>MQTT</span><span>PowerShell</span><span>Python</span><span>REST APIs</span><span>Git</span></p></div>
+          <div><h3>Software &amp; hardware</h3><p class="tags"><span>Google Workspace</span><span>Microsoft 365</span><span>HubSpot</span><span>Teams</span><span>Zoom</span><span>SharePoint</span><span>Server hardware</span><span>Micro soldering</span></p></div>
+        </div>
+
+        <div class="cards two creds">
+          <article class="card">
+            <p class="label">certifications</p>
+            <ul class="plain">
+              <li>CompTIA A+</li>
+              <li>Google IT Support Professional Certificate</li>
+              <li>Microsoft IT Support Specialist Certificate</li>
+            </ul>
+          </article>
+          <article class="card">
+            <p class="label">education</p>
+            <ul class="plain">
+              <li>High School Diploma</li>
+              <li>Greenfield Central High School, Greenfield, Indiana</li>
+            </ul>
+          </article>
+        </div>
+      </div>
     </section>
 
-    <section id="education">
-      <h2>Education</h2>
-      <p>High School Diploma, Greenfield Central High School, Greenfield, Indiana</p>
+    <section id="contact" class="section">
+      <div class="wrap">
+        <h2><span>05</span>Contact</h2>
+        <div class="panel contact">
+          <div class="panel-title"><span class="dots"><i></i><i></i><i></i></span>contact</div>
+          <dl>
+            <dt>email</dt><dd><a href="mailto:begley.brandon@yahoo.com">begley.brandon@yahoo.com</a></dd>
+            <dt>linkedin</dt><dd><a href="https://www.linkedin.com/in/brandon-begley-7b1731327/">linkedin.com/in/brandon-begley-7b1731327</a></dd>
+            <dt>github</dt><dd><a href="https://github.com/Brandon-Begley">github.com/Brandon-Begley</a></dd>
+            <dt>location</dt><dd>Greenfield, Indiana</dd>
+          </dl>
+        </div>
+      </div>
     </section>
   </main>
 
-  <footer class="wrap foot">
-    <p>Brandon Begley · <a href="mailto:begley.brandon@yahoo.com">begley.brandon@yahoo.com</a> · <a href="https://www.linkedin.com/in/brandon-begley-7b1731327/">LinkedIn</a> · <a href="https://github.com/Brandon-Begley">GitHub</a></p>
+  <footer class="foot">
+    <div class="wrap">Brandon Begley · Built by hand and served from GitHub Pages.</div>
   </footer>
 </body>
 </html>
