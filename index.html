@@ -22,6 +22,7 @@
         <a href="#projects">projects</a>
         <a href="#skills">skills</a>
         <a href="#contact">contact</a>
+        <a href="status.html" class="live-link"><i class="pulse"></i>live</a>
       </nav>
     </div>
   </header>
@@ -140,6 +141,7 @@
     <section id="homelab" class="section alt">
       <div class="wrap">
         <h2><span>02</span>Homelab</h2>
+        <a class="live-chip" href="status.html" id="live-chip"><i class="pulse"></i><span id="live-chip-text">Live status</span> →</a>
         <p class="intro">
           A three-node Proxmox VE cluster and a Raspberry Pi behind a segmented UniFi network. It
           runs the services my family uses every day, and it's where I practice running
@@ -273,5 +275,16 @@
   <footer class="foot">
     <div class="wrap">Brandon Begley · Built by hand and served from GitHub Pages.</div>
   </footer>
+
+  <script>
+    // Live chip: summary from the homelab status snapshot (see status.html).
+    fetch("https://gist.githubusercontent.com/Brandon-Begley/578d2c0da0130201e645b5559ba7502c/raw/status.json?t=" + Math.floor(Date.now() / 60000))
+      .then(function (r) { return r.json(); })
+      .then(function (s) {
+        var fresh = Date.now() - new Date(s.generated).getTime() < 20 * 60000;
+        if (fresh) document.getElementById("live-chip-text").textContent = "Live: " + s.summary.up + "/" + s.summary.total + " systems up";
+      })
+      .catch(function () {});
+  </script>
 </body>
 </html>

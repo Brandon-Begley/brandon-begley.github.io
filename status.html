@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Homelab Status | Brandon Begley</title>
+  <meta name="description" content="Live status and uptime history for the Fortress of DOOM homelab: network and Proxmox servers, published from Uptime Kuma.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="bar">
+    <div class="wrap bar-inner">
+      <a class="host" href="index.html">brandon-begley<span>.github.io</span></a>
+      <nav aria-label="Sections">
+        <a href="index.html#experience">experience</a>
+        <a href="index.html#homelab">homelab</a>
+        <a href="index.html#projects">projects</a>
+        <a href="index.html#skills">skills</a>
+        <a href="status.html" class="live-link current"><i class="pulse"></i>live</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero status-hero">
+      <div class="wrap">
+        <p class="eyebrow">Fortress of DOOM · live</p>
+        <h1>Homelab status</h1>
+        <p class="summary">
+          Network and server health from my homelab, as Uptime Kuma sees it. The page refreshes
+          itself every minute.
+        </p>
+
+        <div class="panel banner" id="banner" data-state="loading">
+          <div class="banner-main">
+            <span class="state-dot"></span>
+            <div>
+              <p class="banner-title" id="banner-title">Loading status…</p>
+              <p class="banner-sub" id="banner-sub">Fetching the latest snapshot</p>
+            </div>
+          </div>
+          <a class="btn" href="#how">How this works</a>
+        </div>
+
+        <ul class="metrics four" id="metrics" aria-live="polite">
+          <li><b id="m-up">–</b><span>services up right now</span></li>
+          <li><b id="m-nodes">–</b><span>Proxmox nodes online</span></li>
+          <li><b id="m-30">–</b><span>average uptime, last 30 days</span></li>
+          <li><b id="m-wan">–</b><span>internet latency</span></li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="wrap" id="groups">
+        <noscript><p class="intro">This page needs JavaScript to load the live snapshot.</p></noscript>
+      </div>
+    </section>
+
+    <section id="how" class="section alt">
+      <div class="wrap">
+        <h2><span>//</span>How this works</h2>
+        <p class="intro">
+          GitHub Pages can only serve static files, and nothing in the lab is exposed to the
+          internet. So the lab pushes its status out instead of the site reaching in.
+        </p>
+        <div class="cards three">
+          <article class="card">
+            <p class="label">1 · check</p>
+            <h3>Uptime Kuma</h3>
+            <p>Checks every device and server every 60 seconds by ping or HTTP and keeps daily and hourly uptime rollups.</p>
+          </article>
+          <article class="card">
+            <p class="label">2 · publish</p>
+            <h3>Push job</h3>
+            <p>A systemd timer runs a small Node script every 5 minutes. It reads Kuma's database read-only, keeps an explicit allow list of monitors, drops hostnames, addresses and error text, and writes the result to a public Gist.</p>
+          </article>
+          <article class="card">
+            <p class="label">3 · render</p>
+            <h3>This page</h3>
+            <p>Your browser fetches the snapshot from the Gist and draws it. If the snapshot gets old, the page says so instead of pretending everything is fine.</p>
+          </article>
+        </div>
+        <p class="fineprint">
+          The token on the lab side can only edit Gists. Raw snapshot:
+          <a id="raw-link" href="https://gist.github.com/Brandon-Begley/578d2c0da0130201e645b5559ba7502c">status.json</a>.
+          Full write-up in the <a href="https://github.com/Brandon-Begley/Homelab-Documentation">homelab documentation</a>.
+        </p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="foot">
+    <div class="wrap">Brandon Begley · Built by hand and served from GitHub Pages.</div>
+  </footer>
+
+  <script src="js/status.js"></script>
+</body>
+</html>
