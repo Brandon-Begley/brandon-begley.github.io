@@ -1,0 +1,146 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="650" viewBox="0 0 1120 650" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif">
+  <style>
+    .title { font-size: 17px; font-weight: 700; fill: #1f2328; }
+    .sub   { font-size: 12px; fill: #656d76; }
+    .t  { font-size: 13px; font-weight: 600; fill: #1f2328; }
+    .s  { font-size: 11px; fill: #656d76; }
+    .i  { font-size: 11.5px; fill: #1f2328; }
+    .h  { font-size: 13px; font-weight: 600; fill: #1f2328; }
+    .box { fill: #ffffff; stroke: #d0d7de; stroke-width: 1; }
+    .col { fill: #f6f8fa; stroke: #d0d7de; stroke-width: 1; }
+    .ln  { stroke: #8c959f; stroke-width: 1.5; fill: none; }
+    .dash { stroke: #8c959f; stroke-width: 1.5; fill: none; stroke-dasharray: 5 4; }
+    .note { font-size: 11px; fill: #57606a; }
+  </style>
+
+  <rect width="1120" height="650" fill="#ffffff"/>
+
+  <!-- Title -->
+  <text class="title" x="20" y="34">Fortress of DOOM</text>
+  <text class="sub" x="20" y="52">Homelab network, December 2026</text>
+
+  <!-- Remote devices -->
+  <rect class="box" x="230" y="20" width="200" height="46" rx="6"/>
+  <text class="t" x="330" y="40" text-anchor="middle">Remote devices</text>
+  <text class="s" x="330" y="56" text-anchor="middle">phones and laptops on Tailscale</text>
+  <line class="dash" x1="430" y1="43" x2="470" y2="43"/>
+
+  <!-- Internet -->
+  <rect class="box" x="470" y="20" width="180" height="46" rx="6"/>
+  <text class="t" x="560" y="40" text-anchor="middle">Internet</text>
+  <text class="s" x="560" y="56" text-anchor="middle">AT&amp;T fiber</text>
+  <line class="ln" x1="560" y1="66" x2="560" y2="90"/>
+
+  <!-- Gateway -->
+  <rect class="box" x="410" y="90" width="300" height="54" rx="6" style="stroke:#57606a;stroke-width:1.5"/>
+  <text class="t" x="560" y="112" text-anchor="middle">UniFi Dream Machine Pro</text>
+  <text class="s" x="560" y="130" text-anchor="middle">gateway · zone firewall · DHCP · IPS</text>
+  <text class="note" x="726" y="110">Only port forward: Plex</text>
+  <text class="note" x="726" y="126">Admin interfaces: tailnet only</text>
+
+  <!-- Trunk -->
+  <line class="ln" x1="560" y1="144" x2="560" y2="166"/>
+  <line class="ln" x1="100" y1="166" x2="1027" y2="166"/>
+  <line class="ln" x1="100" y1="166" x2="100" y2="186"/>
+  <line class="ln" x1="475" y1="166" x2="475" y2="186"/>
+  <line class="ln" x1="855" y1="166" x2="855" y2="186"/>
+  <line class="ln" x1="1027" y1="166" x2="1027" y2="186"/>
+
+  <!-- VLAN 3 Management -->
+  <rect class="col" x="20" y="186" width="160" height="384" rx="8"/>
+  <path d="M20 230 V194 a8 8 0 0 1 8 -8 H172 a8 8 0 0 1 8 8 V230 Z" fill="#fbefff" stroke="#d0d7de"/>
+  <text class="h" x="32" y="205" style="fill:#6639ba">VLAN 3 · Management</text>
+  <text class="s" x="32" y="221">10.0.10.0/24</text>
+  <rect class="box" x="32" y="244" width="136" height="44" rx="5"/>
+  <text class="t" x="44" y="263">U7 Lite AP</text>
+  <text class="s" x="44" y="279">Wi-Fi 7, one SSID</text>
+  <rect class="box" x="32" y="298" width="136" height="44" rx="5"/>
+  <text class="t" x="44" y="317">Flex Mini</text>
+  <text class="s" x="44" y="333">access switch</text>
+
+  <!-- VLAN 2 Homelab -->
+  <rect class="col" x="195" y="186" width="560" height="384" rx="8"/>
+  <path d="M195 230 V194 a8 8 0 0 1 8 -8 H747 a8 8 0 0 1 8 8 V230 Z" fill="#ddf4ff" stroke="#d0d7de"/>
+  <text class="h" x="207" y="205" style="fill:#0550ae">VLAN 2 · Homelab / Servers</text>
+  <text class="s" x="207" y="221">10.0.20.0/24</text>
+
+  <rect x="207" y="240" width="536" height="210" rx="6" fill="none" stroke="#54aeff" stroke-width="1.2" stroke-dasharray="6 4"/>
+  <text class="s" x="219" y="257" style="fill:#0550ae">Proxmox VE 9.1 cluster</text>
+
+  <rect class="box" x="219" y="266" width="166" height="172" rx="5"/>
+  <text class="t" x="231" y="286">Hogwarts</text>
+  <text class="s" x="231" y="302">media · metrics · apps</text>
+  <text class="i" x="231" y="324">Plex + *arr stack</text>
+  <text class="i" x="231" y="340">Tautulli</text>
+  <text class="i" x="231" y="356">Prometheus, Grafana</text>
+  <text class="i" x="231" y="372">UnPoller, SNMP exporter</text>
+  <text class="i" x="231" y="388">Mealie</text>
+  <text class="i" x="231" y="404">Vaultwarden</text>
+  <text class="i" x="231" y="420">PegaProx</text>
+
+  <rect class="box" x="392" y="266" width="166" height="172" rx="5"/>
+  <text class="t" x="404" y="286">Death-Star</text>
+  <text class="s" x="404" y="302">AI · dev · Windows</text>
+  <text class="i" x="404" y="324">mo-ai (Hermes agent)</text>
+  <text class="i" x="404" y="340">Immich</text>
+  <text class="i" x="404" y="356">RemoteCodeServer</text>
+  <text class="i" x="404" y="372">AMP game servers</text>
+  <text class="i" x="404" y="388">DC01, Win11</text>
+  <text class="i" x="404" y="404">OpenMediaVault</text>
+
+  <rect class="box" x="565" y="266" width="166" height="172" rx="5"/>
+  <text class="t" x="577" y="286">MoServer</text>
+  <text class="s" x="577" y="302">storage · core home services</text>
+  <text class="i" x="577" y="324">TrueNAS</text>
+  <text class="i" x="577" y="340">Home Assistant OS</text>
+  <text class="i" x="577" y="356">AdGuard Home</text>
+  <text class="i" x="577" y="372">Tailscale subnet router</text>
+  <text class="i" x="577" y="388">Uptime Kuma, Homepage</text>
+  <text class="i" x="577" y="404">Fitness Hub</text>
+  <text class="i" x="577" y="420">Baby Buddy</text>
+
+  <rect class="box" x="207" y="466" width="262" height="64" rx="5"/>
+  <text class="t" x="219" y="486">automation-pi</text>
+  <text class="s" x="219" y="502">Raspberry Pi 4, outside the cluster</text>
+  <text class="i" x="219" y="520">n8n · netboot.xyz (PXE)</text>
+
+  <!-- VLAN 4 IoT -->
+  <rect class="col" x="770" y="186" width="170" height="384" rx="8"/>
+  <path d="M770 230 V194 a8 8 0 0 1 8 -8 H932 a8 8 0 0 1 8 8 V230 Z" fill="#fff8c5" stroke="#d0d7de"/>
+  <text class="h" x="782" y="205" style="fill:#7d4e00">VLAN 4 · IoT</text>
+  <text class="s" x="782" y="221">10.0.30.0/24 · untrusted</text>
+  <rect class="box" x="782" y="244" width="146" height="44" rx="5"/>
+  <text class="t" x="794" y="263">Lights</text>
+  <text class="s" x="794" y="279">Govee · WLED</text>
+  <rect class="box" x="782" y="298" width="146" height="44" rx="5"/>
+  <text class="t" x="794" y="317">Cameras and plugs</text>
+  <text class="s" x="794" y="333">Wyze</text>
+  <rect class="box" x="782" y="352" width="146" height="44" rx="5"/>
+  <text class="t" x="794" y="371">Displays</text>
+  <text class="s" x="794" y="387">Echo Show 5 and 8</text>
+  <rect class="box" x="782" y="406" width="146" height="44" rx="5"/>
+  <text class="t" x="794" y="425">Sensors</text>
+  <text class="s" x="794" y="441">BT proxy · thermometers</text>
+  <rect class="box" x="782" y="460" width="146" height="44" rx="5"/>
+  <text class="t" x="794" y="479">TV</text>
+  <text class="s" x="794" y="495">Fire TV</text>
+  <text class="note" x="782" y="528">Can reach: DNS, Home</text>
+  <text class="note" x="782" y="543">Assistant, Plex, game</text>
+  <text class="note" x="782" y="558">streaming</text>
+
+  <!-- VLAN 5 LAN -->
+  <rect class="col" x="955" y="186" width="145" height="384" rx="8"/>
+  <path d="M955 230 V194 a8 8 0 0 1 8 -8 H1092 a8 8 0 0 1 8 8 V230 Z" fill="#dafbe1" stroke="#d0d7de"/>
+  <text class="h" x="967" y="205" style="fill:#116329">VLAN 5 · LAN</text>
+  <text class="s" x="967" y="221">10.0.40.0/24 · trusted</text>
+  <rect class="box" x="967" y="244" width="121" height="44" rx="5"/>
+  <text class="t" x="979" y="263">PCs</text>
+  <text class="s" x="979" y="279">desktops, laptops</text>
+  <rect class="box" x="967" y="298" width="121" height="44" rx="5"/>
+  <text class="t" x="979" y="317">Phones</text>
+  <text class="s" x="979" y="333">family iPhones</text>
+
+  <!-- Footer -->
+  <text class="note" x="20" y="600">Remote devices reach every VLAN through the Tailscale subnet router on MoServer. Infrastructure alerts go to Discord;</text>
+  <text class="note" x="20" y="616">household notifications go to phones through Home Assistant.</text>
+</svg>
